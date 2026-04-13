@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  background: #faf9f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(244, 132, 95, 0.24);
+}
+
+@keyframes heatmapFade {
+  0% {
+    opacity: 0;
+    filter: blur(32px);
+  }
+
+  100% {
+    opacity: 0.9;
+    filter: blur(0px);
+  }
+}
+
+.animate-heatmap {
+  animation: heatmapFade 900ms ease-out;
+}

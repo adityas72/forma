@@ -1,0 +1,18 @@
+{
+  "name": "forma",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @forma/web & npm run dev -w @forma/api",
+    "dev:web": "npm run dev -w @forma/web",
+    "dev:api": "npm run dev -w @forma/api",
+    "build": "npm run build -w @forma/shared && npm run build -w @forma/api && npm run build -w @forma/web",
+    "lint": "npm run lint -w @forma/web && npm run lint -w @forma/api",
+    "typecheck": "npm run typecheck -w @forma/shared && npm run typecheck -w @forma/api && npm run typecheck -w @forma/web"
+  }
+}
